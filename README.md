@@ -1,5 +1,9 @@
 
 # MissionGuard
+
+<!-- project-navigation:start -->
+[Architecture](docs/ARCHITECTURE.md) · [Design choices](docs/DECISIONS.md) · [Portfolio](README.md)
+<!-- project-navigation:end -->
 ### NASA Spacecraft Telemetry Anomaly Detection
 
 [![MissionGuard CI](https://github.com/victorhuii/Spacecraft-Anomaly-Project/actions/workflows/ci.yml/badge.svg)](https://github.com/victorhuii/Spacecraft-Anomaly-Project/actions/workflows/ci.yml)
