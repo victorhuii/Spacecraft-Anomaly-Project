@@ -21,7 +21,7 @@ Existing deployment responded HTTP 200 during this audit.
 
 Connect this repository in Workers & Pages, select Pages and import the Git repository. The committed `wrangler.jsonc` records the output directory; no credentials or account IDs are committed. Cloudflare supplies the deployed URL after a successful build. Do not add a guessed `pages.dev` URL to the profile.
 
-Set the Pages build environment variable `VITE_API_BASE_URL=https://spacecraft-anomaly-project.onrender.com` for the current demo. The lightweight backend exposes `/channels`, `/models`, etc. at its root; `/api` is only the local Vite proxy prefix. Set `MISSIONGUARD_ALLOWED_ORIGINS` on the backend to the exact deployed Pages origin, with no wildcard.
+The committed Wrangler `vars` explicitly preserves the public backend URL; Wrangler is the configuration source of truth. Set the Pages build environment variable `VITE_API_BASE_URL=https://spacecraft-anomaly-project.onrender.com` for the current demo. The lightweight backend exposes `/channels`, `/models`, etc. at its root; `/api` is only the local Vite proxy prefix. Set `MISSIONGUARD_ALLOWED_ORIGINS` on the backend to the exact deployed Pages origin, with no wildcard.
 
 Backend start command: `uvicorn api.demo:app --host 0.0.0.0 --port $PORT`. Install `requirements-demo.txt`, preserve the public `demo_data/` directory, and monitor `/health`, `/channels`, and `/models`. This serves frozen historical predictions without PyTorch. Full local training/inference has different dependencies. Free-host cold starts remain a deployment limitation.
 

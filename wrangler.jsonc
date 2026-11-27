@@ -1,4 +1,7 @@
 {
   "name": "spacecraft-anomaly-project",
-  "pages_build_output_dir": "frontend/dist"
+  "pages_build_output_dir": "frontend/dist",
+  "vars": {
+    "VITE_API_BASE_URL": "https://spacecraft-anomaly-project.onrender.com"
+  }
 }
