@@ -54,3 +54,6 @@ npm-debug.log*
 .coverage
 htmlcov/
 coverage/
+
+# Local Cloudflare tooling state
+.wrangler/

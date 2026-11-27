@@ -2,7 +2,7 @@
 # MissionGuard
 
 <!-- project-navigation:start -->
-[Architecture](docs/ARCHITECTURE.md) · [Design choices](docs/DECISIONS.md) · [Portfolio](README.md) · [Demo and deployment](docs/DEPLOYMENT.md)
+[Architecture](docs/ARCHITECTURE.md) · [Design choices](docs/DECISIONS.md) · [Portfolio](README.md) · [Demo and deployment](docs/DEPLOYMENT.md) · [Open demo](https://spacecraft-anomaly-project.pages.dev)
 <!-- project-navigation:end -->
 ### NASA Spacecraft Telemetry Anomaly Detection
 
